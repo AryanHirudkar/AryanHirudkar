@@ -5,13 +5,13 @@ Curious enough to learn. Determined enough to build.
 </p>
 
 <p align="center">
-<a href="https://aryanhirudkar.page.gd" target="_blank">
+<a href="https://aryanhirudkar.page.gd">
 <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" />
 </a>
-<a href="https://github.com/AryanHirudkar" target='_blank'>
+<a href="https://github.com/AryanHirudkar">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/aryan-hirudkar-006352378" target='_blank'>
+<a href="https://www.linkedin.com/in/aryan-hirudkar-006352378">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
