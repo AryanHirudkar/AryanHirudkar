@@ -89,15 +89,9 @@ https://github.com/AryanHirudkar/Mini-Cloud-Storage-System
 - ✅ Cloud Computing
 - ✅ Software Testing
 - ✅ Oracle Database Foundations
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AryanHirudkar&show_icons=true&theme=github_dark&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryanHirudkar&layout=compact&theme=github_dark&hide_border=true" height="170"/>
-</p>
+- ✅ Software Design and Development
+- ✅ Java (Basic)
+- ✅ SQL (Basic)
 
 ---
 
