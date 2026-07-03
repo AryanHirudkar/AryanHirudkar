@@ -5,7 +5,7 @@ Curious enough to learn. Determined enough to build.
 </p>
 
 <p align="center">
-<a href="https://aryanhirudkar.page.gd" target='_blank'>
+<a href="https://aryanhirudkar.page.gd" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" />
 </a>
 <a href="https://github.com/AryanHirudkar" target='_blank'>
