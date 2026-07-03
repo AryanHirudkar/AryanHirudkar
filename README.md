@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aryan Hirudkar</h1>
 
 <p align="center">
-Turning curiosity into projects and ideas into reality.
+Curious enough to learn. Determined enough to build.
 </p>
 
 <p align="center">
@@ -110,7 +110,7 @@ https://aryanhirudkar.page.gd
 https://www.linkedin.com/in/aryan-hirudkar-006352378
 
 📧 **Email**  
-your-email@example.com
+hirudkararyan@gmail.com
 
 ---
 
