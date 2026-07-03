@@ -1,13 +1,19 @@
 <h1 align="center">Hi 👋, I'm Aryan Hirudkar</h1>
 
 <p align="center">
-Information Technology Student • Curious Learner • Project Builder
+Turning curiosity into projects and ideas into reality.
 </p>
 
 <p align="center">
-<a href="https://aryanhirudkar.page.gd">Portfolio</a> •
-<a href="https://github.com/AryanHirudkar">GitHub</a> •
-<a href="https://www.linkedin.com/in/aryan-hirudkar-006352378">LinkedIn</a>
+<a href="https://aryanhirudkar.page.gd">
+<img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge" />
+</a>
+<a href="https://github.com/AryanHirudkar">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/aryan-hirudkar-006352378">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </p>
 
 ---
@@ -16,7 +22,7 @@ Information Technology Student • Curious Learner • Project Builder
 
 Technology has always fascinated me—not just using it, but understanding how it works behind the scenes.
 
-I'm an Information Technology student who enjoys turning ideas into projects. Whether it's designing a responsive website, exploring cloud technologies, or strengthening my problem-solving skills, I enjoy learning through practical experience.
+I'm an Information Technology student who enjoys turning ideas into projects. Whether it's designing responsive websites, exploring cloud technologies, or strengthening my problem-solving skills, I enjoy learning through practical experience.
 
 I believe every project teaches something new, and I'm always looking for opportunities to improve, experiment, and build.
 
@@ -27,9 +33,10 @@ I believe every project teaches something new, and I'm always looking for opport
 ### Languages
 
 - Java
-- JavaScript
+- C++
 - HTML5
 - CSS3
+- JavaScript
 - SQL
 
 ### Tools & Technologies
@@ -45,7 +52,7 @@ I believe every project teaches something new, and I'm always looking for opport
 
 - Data Structures & Algorithms
 - Object-Oriented Programming
-- Responsive Web Design
+- Responsive Web Development
 
 ---
 
@@ -53,12 +60,12 @@ I believe every project teaches something new, and I'm always looking for opport
 
 ### 🌐 Personal Portfolio
 
-A responsive portfolio website designed to showcase my projects, certifications, and technical journey.
+A modern and responsive portfolio website built using HTML, CSS, and JavaScript to showcase my projects, certifications, and technical journey.
 
-**Live:**  
+🔗 **Live Demo**  
 https://aryanhirudkar.page.gd
 
-**Repository:**  
+📂 **Repository**  
 https://github.com/AryanHirudkar/Portfolio
 
 ---
@@ -67,16 +74,21 @@ https://github.com/AryanHirudkar/Portfolio
 
 A PHP and MySQL-based file management system inspired by cloud storage platforms, developed as a hands-on learning project.
 
+🔗 **Live Demo**  
+https://cloudstorage.site.je
+
+📂 **Repository**  
+https://github.com/AryanHirudkar/Mini-Cloud-Storage-System
+
 > More projects coming soon...
 
 ---
 
 ## 📜 Certifications
 
-- HackerRank SQL (Basic)
-- Oracle Database Foundations
-- Cloud Computing
-- *(Continuously expanding this list.)*
+- ✅ Cloud Computing
+- ✅ Software Testing
+- ✅ Oracle Database Foundations
 
 ---
 
@@ -91,17 +103,17 @@ A PHP and MySQL-based file management system inspired by cloud storage platforms
 
 ## 🤝 Let's Connect
 
-🌐 Portfolio  
+🌐 **Portfolio**  
 https://aryanhirudkar.page.gd
 
-💼 LinkedIn  
+💼 **LinkedIn**  
 https://www.linkedin.com/in/aryan-hirudkar-006352378
 
-📧 Email  
+📧 **Email**  
 your-email@example.com
 
 ---
 
 <p align="center">
-<i>"Learning isn't about collecting technologies—it's about building something meaningful with them."</i>
+<i>"Learning through building. Improving through experience."</i>
 </p>
